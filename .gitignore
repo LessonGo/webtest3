@@ -1,0 +1,28 @@
+# ===== 后端 Java 忽略 =====
+backend/target/
+backend/.settings/
+backend/.project
+backend/.classpath
+backend/.factorypath
+backend/*.log
+backend/*.war
+
+# ===== 前端 Vue 忽略 =====
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# ===== 数据库配置忽略（防止密码泄露）=====
+backend/src/main/resources/jdbc.properties
+
+# ===== IDE 忽略 =====
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
